@@ -18,7 +18,7 @@ int addDigits(int num) {
     return sum;
 }
 
-// alternate and more optimozed solution
+// alternate and more optimozed solution.
 int addDigits(int num) {
     if (num == 0)
         return 0;
